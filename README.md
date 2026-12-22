@@ -1,7 +1,8 @@
 # IMDb Movie Review Sentiment Analysis
-[![Open in Streamlit] https://sentimentanalysisimdb1-jfahgnvqbmjsndywwtvbue.streamlit.app/)
 
 **Live App:** https://sentimentanalysisimdb1-jfahgnvqbmjsndywwtvbue.streamlit.app/
+
+
 A machine learning project that classifies IMDb movie reviews as **Positive** or **Negative** using a trained Keras deep learning model, complete with an interactive web app for live predictions.
 
 ## 📂 Project Structure
