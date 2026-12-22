@@ -55,7 +55,7 @@ python app.py
 
 - **Architecture:** [e.g., Embedding → LSTM / SimpleRNN / Dense]
 - **Loss Function:** Binary Cross-Entropy
-- **Accuracy:** [e.g., ~87% on test set]
+- **Accuracy:** [90% on test set]
 
 ## 💡 Usage
 
