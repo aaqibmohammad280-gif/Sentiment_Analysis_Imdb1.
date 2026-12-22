@@ -1,0 +1,26 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+
+# PyCharm / IDE
+.idea/
+*.iml
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# OS & Streamlit local state
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+
+# Optional: ignore large model artifacts if using Git LFS or Releases instead
+# *.keras
+# *.h5
